@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.simulated_team.simulated.caustica",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["PlotRayCaptureMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

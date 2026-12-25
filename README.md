@@ -1,3 +1,13 @@
+# Caustica Horizon · Fabric 26.2 · MFG Vulkan 1.2.1
+
+**[Скачать JAR / Download](https://github.com/X2XMTUCI/Caustica/releases/tag/horizon-26.2-mfg-1.2.1)** · [Установка и настройка / Setup](horizon-26.2/README.md) · [Build from source](horizon-26.2/BUILD.md)
+
+Ветка для Minecraft 26.2 с Vulkan, Frame Warp и генерацией DLSS-G. В релизе есть основной рендерер и отдельные мосты для MFG Unlock, Voxy и Aeronautics.
+
+This community profile is based on [West68/Caustica-Horizon 3.2.0-alpha.9](https://github.com/West68/Caustica-Horizon/tree/505a852fefbd5c6c77fb646cd3bdadc7c9649d1a). Its renderer changes, native bridge, optional integrations and build instructions live in [horizon-26.2](horizon-26.2). The original project documentation follows.
+
+---
+
 # Caustica Horizon
 
 An enhanced fork of [Caustica](https://github.com/ComfyFluffy/Caustica) by ComfyFluffy — a Vulkan hardware

@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.causticavoxy.mixin",
+  "plugin": "dev.causticavoxy.BridgeMixins",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["HorizonLodCaptureMixin", "HorizonLodRenderMixin", "HorizonLodTexturesMixin", "LocalChunkSenderMixin", "QueuedClientPacket", "ChunkQueueMixin", "ChunkLightQueueMixin", "ChunkPacketBufferMixin", "ChunkSkyAccess", "PreparedChunkMixin", "PhysicsBlocksTerrainMixin", "PhysicsNeighborMixin", "PhysicsModelMixin", "PhysicsRenderableMixin", "PhysicsCaptureMixin", "PhysicsMaterialMixin", "PhysicsTextureSlot", "VoxyClientMixin", "VoxyConfigMixin", "VoxyDetailMenuMixin", "VoxyStorageMixin", "VoxyBlockUpdateMixin"],
+  "injectors": {"defaultRequire": 1}
+}

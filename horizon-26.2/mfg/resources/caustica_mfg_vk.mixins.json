@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "sungu.mfg.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "MouseAccess",
+    "ContextMixin",
+    "CompositeMixin",
+    "TagsMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

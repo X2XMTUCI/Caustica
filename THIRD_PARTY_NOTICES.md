@@ -56,3 +56,7 @@ builds on the user's machine (`assets/caustica/external/`); otherwise Caustica r
 the user's `shaderpacks` folder, and if neither is present it uses its own procedurally generated noise. The
 textures remain the property of their original authors and are not covered by the LGPL. Please support the
 original shader packs.
+
+## Horizon 26.2 profile and MFG Vulkan 1.2.1
+
+The 26.2 renderer, camera bridge and optional integrations are local modifications to the Horizon 3.2.0-alpha.9 base, published on 2026-12-25 under LGPL-3.0-or-later for project-owned code. Their source and build instructions are in horizon-26.2/. The bundled MFG Unlock host, math and parameter implementation are adapted from [MFG Unlock 1.13.0](https://github.com/mavismmg/MFGAdaUnlock-RenoDx/tree/1.13.0), copyright 2026 ImDreamt, [MIT license](horizon-26.2/mfg/resources/META-INF/LICENSE-MFGAdaUnlock). The separate ReShade add-on, NVIDIA Latewarp runtime, game and optional mods are user-supplied. NVIDIA SDK binaries embedded in the underlying renderer retain their original terms. This software contains source code provided by NVIDIA Corporation.

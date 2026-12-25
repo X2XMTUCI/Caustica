@@ -1,0 +1,7 @@
+{
+  "caustica_horizon_voxy.detail": "LOD Detail",
+  "caustica_horizon_voxy.detail.tooltip": "Higher values keep finer distant terrain farther from you and may use more resources. Caustica uses this slider in Adaptive mode.",
+  "caustica_horizon_voxy.grid": "Caustica LOD Cell Size",
+  "caustica_horizon_voxy.grid.adaptive": "Adaptive",
+  "caustica_horizon_voxy.grid.tooltip": "Use fixed 4×4 or 8×8 block surface squares with Caustica on Vulkan. The render distance is capped at about 3,072 blocks for 4×4 and 6,144 for 8×8."
+}

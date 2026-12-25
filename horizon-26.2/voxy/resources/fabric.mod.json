@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "caustica_horizon_voxy",
+  "version": "1.10.0+mc26.2",
+  "name": "Caustica Horizon Voxy Bridge",
+  "description": "Renders Voxy terrain, SeedGen LODs and Physics Mod Pro dynamic blocks in Caustica Horizon's Vulkan ray tracer.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.causticavoxy.VoxyBridge"
+    ]
+  },
+  "mixins": [
+    "caustica-horizon-voxy.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "fabric-api": "*",
+    "minecraft": "26.2",
+    "java": ">=25",
+    "caustica": "3.2.0-alpha.9",
+    "voxy": "0.2.19-beta"
+  }
+}

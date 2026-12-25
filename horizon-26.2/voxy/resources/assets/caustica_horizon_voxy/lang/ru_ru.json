@@ -1,0 +1,7 @@
+{
+  "caustica_horizon_voxy.detail": "Детализация LOD",
+  "caustica_horizon_voxy.detail.tooltip": "Чем выше значение, тем дальше сохраняется мелкая геометрия рельефа и тем больше ресурсов может понадобиться. В Caustica ползунок действует в адаптивном режиме.",
+  "caustica_horizon_voxy.grid": "Размер ячейки LOD в Caustica",
+  "caustica_horizon_voxy.grid.adaptive": "Адаптивный",
+  "caustica_horizon_voxy.grid.tooltip": "Фиксированные квадраты поверхности в Caustica на Vulkan. Дальность ограничена примерно 3072 блоками для 4×4 и 6144 для 8×8."
+}
